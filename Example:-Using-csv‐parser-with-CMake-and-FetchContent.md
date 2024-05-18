@@ -51,10 +51,8 @@ int main()
         "John C. Reilly,Cal Naughton Jr.\r\n"
         "Sacha Baron Cohen,Jean Giard\r\n"_csv;
 
-    for (auto& r : rows) {
-        for (auto& field : r) {
-            std::cout << field.get_sv() << std::endl;
-        }
+    for (auto& row : rows) {
+        std::cout << row[1].get_sv() << " played by " << row[0].get_sv() << std::endl;
     }
 	
     return 0;
@@ -62,4 +60,4 @@ int main()
 ```
 
 # Example Output
-![image](https://github.com/vincentlaucsb/csv-parser/assets/18455475/b0b67641-6ca5-4fad-9625-f55c2aa731bf)
+![image](https://github.com/vincentlaucsb/csv-parser/assets/18455475/6010f53b-403d-42a7-afb3-f2603456a308)
