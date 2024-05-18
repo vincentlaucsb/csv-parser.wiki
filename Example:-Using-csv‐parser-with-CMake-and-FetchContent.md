@@ -40,9 +40,7 @@ target_link_libraries(my-executable csv)
 
 #include "csv.hpp"
 
-# using namespace csv;
 using csv::operator ""_csv;
-using namespace std;
 
 int main()
 {
