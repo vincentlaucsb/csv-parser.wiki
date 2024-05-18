@@ -34,7 +34,7 @@ target_link_libraries(my-executable csv)
 ```
 
 # main.cpp
-```
+```cpp
 // main.cpp : Defines the entry point for the application.
 //
 
