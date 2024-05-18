@@ -24,7 +24,7 @@ FetchContent_Declare(
   csv  
   GIT_REPOSITORY https://github.com/vincentlaucsb/csv-parser.git
   GIT_SHALLOW TRUE 
-  GIT_TAG 2.1.3 
+  GIT_TAG 2.2.1
 ) 
 
 FetchContent_MakeAvailable(csv)
